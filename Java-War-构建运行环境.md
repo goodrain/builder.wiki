@@ -12,11 +12,11 @@ BUILD_ORACLEJDK_URL 默认为空 ORACLEJDK下载路径 文本
 
 4. WEB服务选择
 
-BUILD_RUNTIMES_SERVER tomcat7,tomcat8,tomcat85(默认),tomcat9,jetty7,jetty9
+🙆BUILD_RUNTIMES_SERVER tomcat7,tomcat8,tomcat85(默认),tomcat9,jetty7,jetty9
 
 5.高级特性
 
 BUILD_WEBSERVER_URL: 自定义WebAPP-Runner下载地址 默认为空
-BUILD_ONLINE： 启用公网webapp-runner源
+🙆BUILD_ONLINE： 启用公网webapp-runner源
 
 ```
