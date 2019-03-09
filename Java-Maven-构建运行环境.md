@@ -1,3 +1,4 @@
+```
 1. OpenJDK 选择
 
 🙆 BUILD_RUNTIMES 1.6,1.7,1.8(默认),1.9,10,11
@@ -25,3 +26,4 @@ BUILD_MAVEN_CUSTOM_OPTS Maven构建参数 示例：-DskipTests
 BUILD_MAVEN_CUSTOM_GOALS Maven构建全局参数 示例：clean dependency:list install
 BUILD_MAVEN_SETTINGS_URL Maven配置地址 文本
 BUILD_MAVEN_JAVA_OPTS 示例：-Xmx1024m
+```
