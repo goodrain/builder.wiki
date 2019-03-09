@@ -15,7 +15,7 @@ BUILD_ORACLEJDK_URL 默认为空 ORACLEJDK下载路径 文本
 🙆BUILD_RUNTIMES_SERVER tomcat7,tomcat8,tomcat85(默认),tomcat9,jetty7,jetty9
 
 5.Maven选择
-🙆BUILD_MAVEN_RUNTIMES 3.0.5 3.1.1 3.2.5 3.3.1 3.3.9(默认版本)
+🙆BUILD_RUNTIMES_MAVEN 3.0.5 3.1.1 3.2.5 3.3.1 3.3.9(默认版本)
 
 6. 高级构建
 
